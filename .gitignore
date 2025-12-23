@@ -1,0 +1,15 @@
+# Secrets
+.env.local
+
+# Node / Supabase
+node_modules/
+.supabase/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Docker
+.env
