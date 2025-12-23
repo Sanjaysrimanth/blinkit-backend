@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 set -e
-
 source .env.local
 
-curl -X PUT "$APISIX_ADMIN_URL/apisix/admin/routes/orders-list" \
+curl -X PUT "$APISIX_ADMIN/apisix/admin/routes/orders-list" \
   -H "X-API-KEY: $APISIX_ADMIN_KEY" \
   -H "Content-Type: application/json" \
   -d "{
     \"uri\": \"/api/orders\",
     \"methods\": [\"GET\"],
+    \"priority\": 10,
     \"plugins\": {
       \"proxy-rewrite\": {
         \"regex_uri\": [\"^/api/orders$\", \"/rest/v1/user_orders_view\"],

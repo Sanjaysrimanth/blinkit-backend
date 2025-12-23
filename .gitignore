@@ -1,15 +1,6 @@
-# Secrets
 .env.local
-
-# Node / Supabase
-node_modules/
-.supabase/
-
-# OS
+.env.*
+*.key
+*.pem
+node_modules
 .DS_Store
-
-# Logs
-*.log
-
-# Docker
-.env

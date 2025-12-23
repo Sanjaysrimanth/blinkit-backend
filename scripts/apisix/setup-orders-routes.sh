@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
 set -e
 
-SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+echo "🚀 Installing APISIX order routes..."
 
-"$SCRIPT_DIR/01-orders-list.sh"
-"$SCRIPT_DIR/02-order-details.sh"
+./scripts/apisix/01-orders-list.sh
+./scripts/apisix/02-order-details.sh
+./scripts/apisix/03-order-history.sh
 
 echo "✅ All order routes installed"
